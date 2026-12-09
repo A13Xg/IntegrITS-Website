@@ -1,0 +1,8 @@
+# GitHub Pages (legacy branch build) settings.
+# The live site is the static root (index.html + assets/). Keep source-only
+# material out of the published site: concepts/ is a Vite project whose raw
+# index.html does not run without a build, and refData/ is research notes.
+exclude:
+  - concepts
+  - refData
+  - README.md
