@@ -186,11 +186,13 @@ export default function EditorialLegacyPage() {
                   <h3>{leader.name}</h3>
                   <p className="editorial-leader-card__title">{leader.title}</p>
                   <p>{leader.intro}</p>
-                  <ul>
-                    {leader.highlights.map((highlight) => (
-                      <li key={highlight}>{highlight}</li>
-                    ))}
-                  </ul>
+                  {leader.highlights.length > 0 ? (
+                    <ul>
+                      {leader.highlights.map((highlight) => (
+                        <li key={highlight}>{highlight}</li>
+                      ))}
+                    </ul>
+                  ) : null}
                 </div>
               </article>
             ))}

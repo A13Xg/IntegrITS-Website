@@ -27,4 +27,17 @@ describe('integritsContent', () => {
       ]),
     );
   });
+
+  it('does not invent a biography for leaders without a public bio', () => {
+    const valdez = integritsContent.leadership.find((leader) => leader.id === 'vanessa-valdez');
+    expect(valdez?.highlights).toEqual([]);
+  });
+
+  it('only describes regional field offices with sourced detail', () => {
+    const fieldOffices = ['fort-irwin', 'hill-afb', 'phoenix', 'raleigh'];
+    for (const id of fieldOffices) {
+      const location = integritsContent.locations.find((entry) => entry.id === id);
+      expect(location?.summary).toBe('Regional field operations location.');
+    }
+  });
 });

@@ -134,7 +134,7 @@ const leadership: ReadonlyArray<LeaderProfile> = [
     highlights: [
       'Joined IntegrITS in 2001 and directs day-to-day operations.',
       'Led combat-system integration testing and CEC deployments.',
-      'Supported MDA test events at PMRF, Edwards AFB, and NIWC Pacific.',
+      'Supported Missile Defense Agency test events at the Pacific Missile Range Facility.',
     ],
     portraitPath: 'placeholders/leadership-steve-fox.svg',
   },
@@ -173,11 +173,9 @@ const leadership: ReadonlyArray<LeaderProfile> = [
     intro:
       'Executive leader responsible for the people, workforce, and human-resources functions that support IntegrITS employees and organizational growth.',
     theme: 'People-Centered Integrity',
-    highlights: [
-      'Shapes workforce experience, hiring strategy, and organizational support.',
-      'Centers people systems around respect, balance, and readiness.',
-      'Represents the employee-focused side of mission delivery.',
-    ],
+    // No public biography exists for this role (see refData/IntegrITS_WebsitePlan-content.md,
+    // "Vanessa Valdez" source limitation). Do not add highlights until an approved bio exists.
+    highlights: [],
     portraitPath: 'placeholders/leadership-vanessa-valdez.svg',
   },
   {
@@ -230,7 +228,7 @@ const locations: ReadonlyArray<LocationProfile> = [
     name: 'San Diego HQ',
     region: 'California',
     summary:
-      'Corporate headquarters supporting NAVWAR, NIWC Pacific, contracts, communications, and enterprise leadership.',
+      'Corporate headquarters supporting NAVWAR and NIWC Pacific, program management, C4I and tactical communications, contracts, and corporate operations.',
     specialties: ['Corporate operations', 'Program management', 'C4I support'],
   },
   {
@@ -245,17 +243,15 @@ const locations: ReadonlyArray<LocationProfile> = [
     id: 'fort-irwin',
     name: 'Fort Irwin',
     region: 'California',
-    summary:
-      'Operational support aligned to realistic training environments and mission rehearsal needs.',
-    specialties: ['Training support', 'Operations', 'Mission systems'],
+    summary: 'Regional field operations location.',
+    specialties: ['Regional field operations'],
   },
   {
     id: 'hill-afb',
     name: 'Hill AFB',
     region: 'Utah',
-    summary:
-      'Technical support across sustainment-focused Air Force environments and long-range readiness work.',
-    specialties: ['Sustainment', 'Systems support', 'Readiness'],
+    summary: 'Regional field operations location.',
+    specialties: ['Regional field operations'],
   },
   {
     id: 'kauai-pmrf',
@@ -277,17 +273,15 @@ const locations: ReadonlyArray<LocationProfile> = [
     id: 'phoenix',
     name: 'Phoenix',
     region: 'Arizona',
-    summary:
-      'Regional engineering and program support presence aligned to Western mission partners.',
-    specialties: ['Regional support', 'Engineering', 'Program execution'],
+    summary: 'Regional field operations location.',
+    specialties: ['Regional field operations'],
   },
   {
     id: 'raleigh',
     name: 'Raleigh',
     region: 'North Carolina',
-    summary:
-      'Distributed operations and communications leadership presence supporting East Coast customers and recruiting.',
-    specialties: ['Communications', 'Operations', 'Talent reach'],
+    summary: 'Regional field operations location.',
+    specialties: ['Regional field operations'],
   },
   {
     id: 'pearl-harbor',

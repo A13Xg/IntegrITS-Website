@@ -7,7 +7,7 @@ import {
   Users,
   type LucideIcon,
 } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { useDocumentTitle } from '../components/shared/useDocumentTitle';
 import { integritsContent } from '../content/integritsContent';
 import type { CompanyContent } from '../content/contentTypes';
@@ -30,8 +30,8 @@ export default function ShowcasePage() {
         <p className="showcase-hero__eyebrow">{integritsContent.brand.name}</p>
         <h1 id="showcase-title">IntegrITS Website Design Exploration</h1>
         <p className="showcase-hero__subtitle">
-          Five distinct visual directions built from one shared company story—each one
-          production-ready, responsive, and tailored to a different strategic brand lens.
+          Five distinct visual directions built from one shared company story—each one fully built,
+          responsive, and tailored to a different strategic brand lens.
         </p>
         <div className="showcase-hero__meta" aria-label="Project summary">
           <span>5 concepts</span>
