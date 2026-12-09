@@ -1,5 +1,5 @@
 import { ArrowLeft, ArrowRight, Grid2x2 } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { getConceptNeighbors } from '../../content/integritsContent';
 import type { ConceptSlug } from '../../content/contentTypes';
 

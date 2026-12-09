@@ -1,5 +1,5 @@
 import { lazy, type ComponentType, type LazyExoticComponent } from 'react';
-import { Navigate, Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router';
 import ShowcasePage from './app/ShowcasePage';
 
 const MissionCommandPage = lazy(() => import('./concepts/mission-command/MissionCommandPage'));

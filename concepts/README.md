@@ -1,6 +1,6 @@
 # IntegrITS Website Design Exploration
 
-A production-ready Vite + React + TypeScript showcase for IntegrITS Corporation. The project presents five dramatically different website concepts built from one shared typed content model and deployed with `HashRouter` for GitHub Pages compatibility.
+A Vite + React + TypeScript showcase of five alternative visual directions for the IntegrITS website, built from one shared typed content model (`src/content/integritsContent.ts`). The live site is the static `index.html` at the repository root; this sub-project is a design reference and is not published.
 
 ## Concepts
 
@@ -28,21 +28,22 @@ A production-ready Vite + React + TypeScript showcase for IntegrITS Corporation.
 - Shared strict content model in `src/content/`
 - Responsive concept pages with semantic landmarks and a skip link
 - Skeleton loading states and reduced-motion support
-- GitHub Actions CI and Pages deployment workflows
+- Checked in CI (`.github/workflows/ci.yml`, `concepts` job)
 
 ## Local Development
 
+Requires Node.js 22 or later.
+
 ```bash
+cd concepts
 npm install
 npm run dev
 ```
 
+## Content accuracy
+
+Every fact in `src/content/integritsContent.ts` must come from `../refData/`. Where the sources have no detail (the Chief Human Resources Officer biography; the Fort Irwin, Hill AFB, Phoenix and Raleigh field offices) the content says only what is sourced, and tests in `src/content/integritsContent.test.ts` guard this. Images under `public/placeholders/` are abstract placeholders, not photos.
+
 ## Deployment
 
-The Vite base path is configured for this repository:
-
-```txt
-/IntegrITS-Website/
-```
-
-Push to `main` to trigger the GitHub Pages deployment workflow.
+The build uses a relative base (`base: './'`) with `HashRouter`, so `dist/` works from any sub-path (for example `/IntegrITS-Website/concepts/`). It is not deployed today: publishing it would mean moving GitHub Pages from the branch build to an Actions workflow that assembles the root site plus `concepts/dist`.
